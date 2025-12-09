@@ -1,11 +1,11 @@
 import { createMemoryHistory, createRouter } from 'vue-router'
 
 import HomeView from '@/components/views/HomeView.vue'
-// import AboutView from './AboutView.vue'
+import LoginView from '@/components/views/LoginView.vue'
 
 const routes = [
   { path: '/', component: HomeView },
-//   { path: '/about', component: AboutView },
+  { path: '/login', component: LoginView },
 ]
 
 export const router = createRouter({
