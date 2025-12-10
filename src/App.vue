@@ -1,11 +1,18 @@
-<script setup></script>
-
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+<Navbar />
+  <main>
+    <RouterView />
+  </main>
 </template>
 
-<style scoped></style>
+<script>
+
+  import './components/assets/styles/main.css';
+  import Navbar from './components/layout/Navbar.vue';
+  export default {
+  name: "App",
+  components: {
+    Navbar
+  }
+};
+</script>
